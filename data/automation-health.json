@@ -2,31 +2,25 @@
   "schemaVersion": 1,
   "contract": "dram-automation-health",
   "projectId": "dram",
-  "updatedAt": "2026-11-30T08:27:48.793514Z",
-  "targetDate": "2026-11-30",
-  "status": "ok",
+  "updatedAt": "2026-11-30T15:27:46.383666Z",
+  "targetDate": "2026-12-01",
+  "status": "blocked",
   "collectionOutcome": "success",
-  "targetVerificationOutcome": "success",
-  "testsOutcome": "success",
-  "publicationOutcome": "success",
+  "targetVerificationOutcome": "failure",
+  "testsOutcome": "skipped",
+  "publicationOutcome": "skipped",
   "warningCount": 0,
   "sourceErrorCount": 0,
   "details": [],
-  "blockingReasons": [],
+  "blockingReasons": [
+    "target_date_missing_after_collection"
+  ],
   "consecutiveWarningRuns": 0,
-  "consecutiveBlockingFailures": 0,
+  "consecutiveBlockingFailures": 1,
   "alertThreshold": 3,
   "alertRequired": false,
   "alertReasons": [],
   "history": [
-    {
-      "checkedAt": "2026-11-19T07:29:49.720350Z",
-      "targetDate": "2026-11-19",
-      "status": "ok",
-      "warningCount": 0,
-      "sourceErrorCount": 0,
-      "blockingReasons": []
-    },
     {
       "checkedAt": "2026-11-20T07:20:14.010663Z",
       "targetDate": "2026-11-20",
@@ -202,6 +196,16 @@
       "warningCount": 0,
       "sourceErrorCount": 0,
       "blockingReasons": []
+    },
+    {
+      "checkedAt": "2026-11-30T15:27:46.383666Z",
+      "targetDate": "2026-12-01",
+      "status": "blocked",
+      "warningCount": 0,
+      "sourceErrorCount": 0,
+      "blockingReasons": [
+        "target_date_missing_after_collection"
+      ]
     }
   ]
 }
