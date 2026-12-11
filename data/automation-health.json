@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "contract": "dram-automation-health",
   "projectId": "dram",
-  "updatedAt": "2026-12-11T18:11:31.421273Z",
+  "updatedAt": "2026-12-11T20:56:26.942258Z",
   "targetDate": "2026-12-12",
   "status": "blocked",
   "collectionOutcome": "success",
@@ -12,28 +12,20 @@
   "warningCount": 1,
   "sourceErrorCount": 0,
   "details": [
-    "memorymarket warning: DDR4 8Gb eTT: failed to fetch https://www.memorymarket.com/price/ews/100247: The read operation timed out"
+    "memorymarket warning: LPDDR5X 48Gb: failed to fetch https://www.memorymarket.com/price/ews/100327: The read operation timed out"
   ],
   "blockingReasons": [
     "target_date_missing_after_collection"
   ],
-  "consecutiveWarningRuns": 3,
-  "consecutiveBlockingFailures": 4,
+  "consecutiveWarningRuns": 4,
+  "consecutiveBlockingFailures": 5,
   "alertThreshold": 3,
   "alertRequired": true,
   "alertReasons": [
-    "source warnings persisted for 3 collection runs",
-    "blocking failures persisted for 4 collection runs"
+    "source warnings persisted for 4 collection runs",
+    "blocking failures persisted for 5 collection runs"
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-03T03:54:40.727863Z",
-      "targetDate": "2026-12-03",
-      "status": "ok",
-      "warningCount": 0,
-      "sourceErrorCount": 0,
-      "blockingReasons": []
-    },
     {
       "checkedAt": "2026-12-04T01:16:43.430291Z",
       "targetDate": "2026-12-04",
@@ -206,6 +198,16 @@
     },
     {
       "checkedAt": "2026-12-11T18:11:31.421273Z",
+      "targetDate": "2026-12-12",
+      "status": "blocked",
+      "warningCount": 1,
+      "sourceErrorCount": 0,
+      "blockingReasons": [
+        "target_date_missing_after_collection"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-11T20:56:26.942258Z",
       "targetDate": "2026-12-12",
       "status": "blocked",
       "warningCount": 1,
