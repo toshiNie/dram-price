@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "contract": "dram-automation-health",
   "projectId": "dram",
-  "updatedAt": "2026-12-12T19:40:03.647134Z",
+  "updatedAt": "2026-12-13T13:33:17.223703Z",
   "targetDate": "2026-12-13",
   "status": "blocked",
   "collectionOutcome": "success",
@@ -16,23 +16,13 @@
     "target_date_missing_after_collection"
   ],
   "consecutiveWarningRuns": 0,
-  "consecutiveBlockingFailures": 8,
+  "consecutiveBlockingFailures": 9,
   "alertThreshold": 3,
   "alertRequired": true,
   "alertReasons": [
-    "blocking failures persisted for 8 collection runs"
+    "blocking failures persisted for 9 collection runs"
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-05T10:48:36.237556Z",
-      "targetDate": "2026-12-05",
-      "status": "blocked",
-      "warningCount": 1,
-      "sourceErrorCount": 0,
-      "blockingReasons": [
-        "target_date_missing_after_collection"
-      ]
-    },
     {
       "checkedAt": "2026-12-05T13:26:35.751863Z",
       "targetDate": "2026-12-05",
@@ -207,6 +197,16 @@
     },
     {
       "checkedAt": "2026-12-12T19:40:03.647134Z",
+      "targetDate": "2026-12-13",
+      "status": "blocked",
+      "warningCount": 0,
+      "sourceErrorCount": 0,
+      "blockingReasons": [
+        "target_date_missing_after_collection"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-13T13:33:17.223703Z",
       "targetDate": "2026-12-13",
       "status": "blocked",
       "warningCount": 0,
