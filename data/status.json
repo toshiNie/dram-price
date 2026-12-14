@@ -5,16 +5,16 @@
     "Contract prices are monthly/update-date observations; collected_at is not the effective price date."
   ],
   "counts_by_kind": {
-    "contract": 1016,
-    "spot": 889,
+    "contract": 1024,
+    "spot": 896,
     "spot_proxy": 1395
   },
   "counts_by_source": {
     "memorymarket": 1395,
-    "trendforce": 1905
+    "trendforce": 1920
   },
-  "generated_at": "2026-12-10T14:29:30Z",
-  "observation_count": 3300,
+  "generated_at": "2026-12-14T14:10:44Z",
+  "observation_count": 3315,
   "schema_version": 1,
   "sources": [
     {
