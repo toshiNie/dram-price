@@ -5,16 +5,16 @@
     "Contract prices are monthly/update-date observations; collected_at is not the effective price date."
   ],
   "counts_by_kind": {
-    "contract": 1088,
-    "spot": 952,
-    "spot_proxy": 1459
+    "contract": 1096,
+    "spot": 959,
+    "spot_proxy": 1490
   },
   "counts_by_source": {
-    "memorymarket": 1459,
-    "trendforce": 2040
+    "memorymarket": 1490,
+    "trendforce": 2055
   },
-  "generated_at": "2026-12-28T06:40:27Z",
-  "observation_count": 3499,
+  "generated_at": "2026-12-29T07:11:32Z",
+  "observation_count": 3545,
   "schema_version": 1,
   "sources": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "errors": [],
-      "observation_count": 764,
+      "observation_count": 766,
       "ok": true,
       "source": "memorymarket",
       "urls": [
@@ -79,7 +79,7 @@
         "https://www.memorymarket.com/price/ews/100325"
       ],
       "warnings": [
-        "DDR4 UDIMM 32GB 3200: failed to fetch https://www.memorymarket.com/price/ews/100225: The read operation timed out"
+        "DDR5 SODIMM 16GB 5600: failed to fetch https://www.memorymarket.com/price/ews/100321: The read operation timed out"
       ]
     }
   ]
