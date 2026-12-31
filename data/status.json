@@ -5,16 +5,16 @@
     "Contract prices are monthly/update-date observations; collected_at is not the effective price date."
   ],
   "counts_by_kind": {
-    "contract": 1104,
-    "spot": 966,
+    "contract": 1112,
+    "spot": 973,
     "spot_proxy": 1491
   },
   "counts_by_source": {
     "memorymarket": 1491,
-    "trendforce": 2070
+    "trendforce": 2085
   },
-  "generated_at": "2026-12-30T06:33:21Z",
-  "observation_count": 3561,
+  "generated_at": "2026-12-31T06:25:57Z",
+  "observation_count": 3576,
   "schema_version": 1,
   "sources": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "errors": [],
-      "observation_count": 792,
+      "observation_count": 766,
       "ok": true,
       "source": "memorymarket",
       "urls": [
@@ -78,7 +78,9 @@
         "https://www.memorymarket.com/price/ews/100326",
         "https://www.memorymarket.com/price/ews/100325"
       ],
-      "warnings": []
+      "warnings": [
+        "DDR4 SODIMM 8GB 3200: failed to fetch https://www.memorymarket.com/price/ews/100227: The read operation timed out"
+      ]
     }
   ]
 }
